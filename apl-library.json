@@ -1,20 +1,20 @@
 {
-  "name": "allure_robotframework",
-  "package": "allure-robotframework",
-  "version": "1.0.0",
-  "title": "مكتبة allure_robotframework — مكتبة AllureLibrary للغة APL للغة APL",
-  "description": "مكتبة AllureLibrary للغة APL. كلمات عربية للغة APL تلف حزمة AllureLibrary.",
-  "entry": "allure_robotframework_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "allure-robotframework"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "allure_robotframework"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-allure_robotframework"
+ "name": "allure_robotframework",
+ "package": "allure-robotframework",
+ "version": "1.0.0",
+ "title": "مكتبة allure_robotframework للغة APL",
+ "description": "مكتبة AllureLibrary للغة APL. كلمات عربية للغة APL تلف حزمة AllureLibrary.",
+ "entry": "allure_robotframework_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "allure-robotframework"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "allure_robotframework"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-allure_robotframework"
 }
